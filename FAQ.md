@@ -1,3 +1,6 @@
+# In process of migrating here, old copy at: http://web.archive.org/web/20120529013222/http://cvs.cgiirc.org/cgiirc/wiki?p=FrequentlyAskedQuestions
+
+
 ### I get Internal Server errors or have other installation problems, what should I do?
 
 See InstallationIssues

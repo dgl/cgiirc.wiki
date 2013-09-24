@@ -1,1 +1,2 @@
-Welcome to the cgiirc wiki!
+
+* [FAQ](FAQ)

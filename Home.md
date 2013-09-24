@@ -1,1 +1,1 @@
-* [wiki/FAQ](FAQ)
+* [[FAQ]]
